@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Filipini | Análise de Dados & BI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* cinza mais claro */
+            color: #111827; /* cinza mais escuro */
+        }
+        .header-gradient {
+            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px M6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e5e7eb;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .tag {
+            background-color: #e0e7ff;
+            color: #3730a3;
+            font-weight: 500;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-top: 4px;
+        }
+        .section-title {
+            color: #111827;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Cabeçalho -->
+    <header class="header-gradient text-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight">Ricardo Filipini</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#sobre" class="hover:text-blue-300 transition-colors">Sobre</a>
+                <a href="#experiencia" class="hover:text-blue-300 transition-colors">Experiência</a>
+                <a href="#educacao" class="hover:text-blue-300 transition-colors">Educação</a>
+                <a href="#contato" class="bg-white text-gray-800 font-semibold px-4 py-2 rounded-lg hover:bg-gray-200 transition-transform transform hover:scale-105">Contato</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#sobre" class="block py-2 hover:text-blue-300">Sobre</a>
+            <a href="#experiencia" class="block py-2 hover:text-blue-300">Experiência</a>
+            <a href="#educacao" class="block py-2 hover:text-blue-300">Educação</a>
+            <a href="#contato" class="block py-2 hover:text-blue-300">Contato</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Seção Principal (Hero) -->
+        <section class="flex flex-col md:flex-row items-center mb-20 text-center md:text-left">
+            <img src="perfil-ricardo.jpg" alt="Foto de Ricardo Filipini" class="w-40 h-40 rounded-full mx-auto md:mx-0 mb-6 md:mb-0 md:mr-10 border-4 border-white shadow-xl">
+            <div>
+                <h1 class="text-5xl font-extrabold text-gray-800 mb-2">Ricardo Filipini</h1>
+                <p class="text-xl text-gray-600 font-light">
+                    Gerente de análise de dados | Power BI | SQL | Python | Modelagem de Dados | ETL | Business Intelligence (BI) | Data Analytics | Data Science | Cloud computing | IA
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="mb-20">
+            <div class="card p-8">
+                <h2 class="text-3xl font-bold section-title mb-6 flex items-center">
+                    <i data-lucide="user-round" class="w-8 h-8 mr-3 text-blue-600"></i>
+                    Resumo Profissional
+                </h2>
+                <div class="space-y-4 text-gray-700 leading-relaxed">
+                    <p>
+                        Trabalho como gerente de dados, fazendo a gestão da equipe e utilizando Data Analytics, Business Intelligence (BI) e modelagem matemática. Experiência em SQL (Postgree, BigQuery, MySQL) e experiência em desenvolvimento de relatórios em Power BI (DAX). Experiência em modelagem multidimensional (Power BI, Excel), experiência em Python (pandas, numpy, scikit, matplotlib). Experiência em ETL (M, DataFlow, Spark) e experiência em gestão de Datawarehouse, Data Lake, e experiência com ferramentas ágeis de gestão (Scrum, Kanban). Experiência em Cloud computing (AWS, Azure). Conhecimento em banco de dados NoSQL (MongoDB, Cassandra), e conhecimento em IA (redes neurais, regressão logística, Deep Learning). Conhecimento em Sharepoint, Power Automate. Interessado em IA, BI e Ciência de Dados.
+                    </p>
+                </div>
+                <div class="mt-8">
+                    <h3 class="text-2xl font-bold section-title mb-4 flex items-center">
+                        <i data-lucide="gem" class="w-7 h-7 mr-3 text-blue-600"></i>
+                        Conquistas Chave
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-blue-50 p-4 rounded-lg"><strong>Improved Team Productivity:</strong> Managed a 20% increase in team productivity through agile methodologies implementation.</div>
+                        <div class="bg-blue-50 p-4 rounded-lg"><strong>Streamlined Data Loading:</strong> Successfully led ETL processes reducing data loading time by 30% using DataFlows.</div>
+                        <div class="bg-blue-50 p-4 rounded-lg"><strong>Enhanced Reporting Clarity:</strong> Developed Power BI reports achieving 95% user satisfaction in analytics clarity.</div>
+                        <div class="bg-blue-50 p-4 rounded-lg"><strong>Boosted Sales Achievement:</strong> Increased sales targets met by 15% through strategic planning and market analysis.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Experiência -->
+        <section id="experiencia" class="mb-20">
+             <h2 class="text-3xl font-bold section-title mb-8 flex items-center">
+                <i data-lucide="briefcase" class="w-8 h-8 mr-3 text-blue-600"></i>
+                Experiência Profissional
+            </h2>
+            <div class="space-y-8">
+                <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Gerente de análise de dados</h3>
+                    <p class="font-semibold text-blue-700">Araguaia</p>
+                    <p class="text-sm text-gray-500 mb-3">02/2023 - 04/2025 | Anápolis, Brazil</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1">
+                        <li>Gerencia time de análise de dados utilizando conceitos ágeis (Scrum, Kanban, Lean Sixsigma);</li>
+                        <li>Gerenciar processo de ETL (DataFlows) para ingestão de dados em Datawarehouses;</li>
+                        <li>Gerenciar confecção e disponibilização de Relatórios analíticos (Power BI);</li>
+                        <li>Participar do planejamento estratégico da empresa com definições de mercado, logística e expansão (Análise de Mercado, SWOT, ESG);</li>
+                        <li>Gestão de metas de vendas e programa de incentivos da empresa;</li>
+                        <li>Gestão do Potencial de Mercado no CRM.</li>
+                    </ul>
+                </div>
+                <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Coordenador de planejamento estratégico</h3>
+                    <p class="font-semibold text-blue-700">Araguaia</p>
+                    <p class="text-sm text-gray-500 mb-3">09/2020 - 01/2023 | Anápolis, Brazil</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1">
+                        <li>Planejamento Orçamentário com plano de receita divididos por tempo e outras granularidades;</li>
+                        <li>Gestão de metas de vendas com relatórios de acompanhamento através de Modelagem multidimensional e utilizando de Power Query e o DAX;</li>
+                        <li>Coordenação da equipe de analise de Dados;</li>
+                        <li>Gestão de programa de incentivos;</li>
+                        <li>Planejamento Estratégico (análise de mercado, SWOT, ESG).</li>
+                    </ul>
+                </div>
+                 <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Engenheiro de projetos</h3>
+                    <p class="font-semibold text-blue-700">Brasfilter</p>
+                    <p class="text-sm text-gray-500 mb-3">08/2018 - 09/2020 | Anápolis, Brazil</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1">
+                        <li>Controle de KPIs de Portifólio de Projetos e Gestão do time de engenharia;</li>
+                        <li>Planejamento de CAPEX, matriz de priorização de Portfólio de Projetos;</li>
+                        <li>Relatórios one pager automatizados contendo KPIs (custo, cronograma e escopo) de projetos;</li>
+                        <li>Idealização e implementação de Database Central de Engenharia.</li>
+                    </ul>
+                </div>
+                 <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Projetista</h3>
+                    <p class="font-semibold text-blue-700">Gade engeharia</p>
+                    <p class="text-sm text-gray-500 mb-3">08/2016 - 05/2018 | Goiânia, Brazil</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1">
+                        <li>Controle de escopo, orçamento e cronograma de Projetos da Cargill;</li>
+                        <li>Relatórios de indicadores de Projeto;</li>
+                        <li>Soluções de Projeto.</li>
+                    </ul>
+                </div>
+                 <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Estagiário de engenharia de projeto</h3>
+                    <p class="font-semibold text-blue-700">Cargill</p>
+                    <p class="text-sm text-gray-500 mb-3">09/2014 - 07/2016 | Goiânia, Brazil</p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1">
+                        <li>Controle de escopo, orçamento e cronograma de Projetos de CAPEX;</li>
+                        <li>Idealização e implementação de fluxo para requisições de projeto de forma automatizada.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+         <!-- Seção Educação -->
+        <section id="educacao" class="mb-20">
+            <h2 class="text-3xl font-bold section-title mb-8 flex items-center">
+                <i data-lucide="graduation-cap" class="w-8 h-8 mr-3 text-blue-600"></i>
+                Educação
+            </h2>
+            <div class="space-y-8">
+                <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Pós-graduação Lato Sensu - Especialização, Arquitetura de Sistemas da Informação e Cibersegurança</h3>
+                    <p class="font-semibold text-blue-700">Faculdade Focus</p>
+                    <p class="text-sm text-gray-500">04/2024 - 04/2025</p>
+                </div>
+                <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Pós-graduação Lato Sensu, Algoritmos e Estrutura de Dados</h3>
+                    <p class="font-semibold text-blue-700">Faculdade Focus</p>
+                    <p class="text-sm text-gray-500">01/2024 - 07/2024</p>
+                </div>
+                 <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Bacharelado em Engenharia, Engenharia Mecânica</h3>
+                    <p class="font-semibold text-blue-700">Universidade Federal de Goiás</p>
+                    <p class="text-sm text-gray-500">01/2010 - 02/2017</p>
+                </div>
+                <div class="card p-6">
+                    <h3 class="text-xl font-bold text-gray-800">Graduação Sanduíche, Engenharia Mecânica</h3>
+                    <p class="font-semibold text-blue-700">Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg</p>
+                    <p class="text-sm text-gray-500">01/2013 - 02/2014</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-10">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold">Entre em Contato</h3>
+                    <p class="text-gray-400 mt-2">Disponível para novas oportunidades e colaborações.</p>
+                     <p class="text-blue-400 mt-1">ricardo.filipini@email.com</p> <!-- Substitua pelo seu email -->
+                </div>
+                <div class="flex space-x-4">
+                    <a href="https://www.linkedin.com/in/ricardo-filipini" target="_blank" aria-label="LinkedIn" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 Ricardo Filipini. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Lógica para menu mobile
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fecha o menu mobile ao clicar em um link
+        mobileMenu.addEventListener('click', (event) => {
+            if (event.target.tagName === 'A') {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
+
+
